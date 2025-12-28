@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>House Price Prediction Model - Project Details</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="logo">📚 Student Project Helper Hub</a>
+            <button class="mobile-menu-toggle">☰</button>
+            <ul class="nav-menu">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../project-ideas.html">Project Ideas</a></li>
+                <li><a href="../tools.html">Tools</a></li>
+                <li><a href="../learn.html">Learn</a></li>
+                <li><a href="../free-pdfs.html">Free PDFs</a></li>
+                <li><a href="../about.html">About</a></li>
+            </ul>
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+            <section class="section">
+                <div class="card" style="max-width: 900px; margin: 0 auto;">
+                    <div class="category-badge badge-ml">Machine Learning Project</div>
+                    <h1>House Price Prediction Model</h1>
+                    <p style="color: var(--text-light); margin-bottom: 2rem;">Build a machine learning model to predict house prices based on features like location, size, and amenities using regression algorithms.</p>
+                    <h2>Problem Statement</h2>
+                    <p>Accurately predicting house prices is essential for buyers, sellers, and real estate professionals. This project develops a regression model that estimates property values based on various features such as square footage, number of bedrooms, location, and amenities.</p>
+                    <h2>Objectives</h2>
+                    <ul style="margin-left: 2rem; margin-bottom: 2rem;">
+                        <li>Collect and preprocess house price datasets</li>
+                        <li>Perform feature engineering and selection</li>
+                        <li>Train multiple regression models (Linear, Ridge, Lasso, Random Forest)</li>
+                        <li>Evaluate model performance using appropriate metrics</li>
+                        <li>Create visualizations showing predictions vs actual prices</li>
+                        <li>Deploy model for making predictions on new data</li>
+                    </ul>
+                    <h2>Technologies Used</h2>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-bottom: 2rem;">
+                        <div class="card" style="padding: 1rem;"><strong>Python</strong></div>
+                        <div class="card" style="padding: 1rem;"><strong>Scikit-learn</strong></div>
+                        <div class="card" style="padding: 1rem;"><strong>Pandas</strong></div>
+                        <div class="card" style="padding: 1rem;"><strong>Linear Regression</strong></div>
+                    </div>
+                    <h2>Dataset / Tools Used</h2>
+                    <ul style="margin-left: 2rem; margin-bottom: 2rem;">
+                        <li><strong>Dataset:</strong> Boston Housing Dataset, California Housing Dataset, or custom real estate data</li>
+                        <li><strong>Features:</strong> Square footage, bedrooms, bathrooms, location, age, amenities</li>
+                        <li><strong>Target:</strong> House price in currency units</li>
+                    </ul>
+                    <h2>Step-by-Step Implementation</h2>
+                    
+                    <h3>Phase 1: Data Exploration and Preprocessing</h3>
+                    <ol style="margin-left: 2rem; margin-bottom: 1.5rem;">
+                        <li>Load house price dataset using pandas and examine structure</li>
+                        <li>Perform exploratory data analysis: summary statistics, data types, missing values</li>
+                        <li>Visualize distributions of target variable (price) and features</li>
+                        <li>Handle missing values using appropriate imputation strategies</li>
+                        <li>Detect and treat outliers using IQR method or domain knowledge</li>
+                        <li>Encode categorical variables (location, property type) using one-hot encoding</li>
+                    </ol>
+
+                    <h3>Phase 2: Feature Engineering</h3>
+                    <ol style="margin-left: 2rem; margin-bottom: 1.5rem;">
+                        <li>Create derived features: price per square foot, age of property, total rooms</li>
+                        <li>Normalize numerical features to similar scales</li>
+                        <li>Handle skewed distributions using log transformation if needed</li>
+                        <li>Select relevant features and remove multicollinearity</li>
+                        <li>Split dataset into features (X) and target variable (y)</li>
+                    </ol>
+
+                    <h3>Phase 3: Model Training</h3>
+                    <ol style="margin-left: 2rem; margin-bottom: 1.5rem;">
+                        <li>Split data into training set (80%) and testing set (20%)</li>
+                        <li>Train Linear Regression model as baseline</li>
+                        <li>Train Ridge Regression with regularization</li>
+                        <li>Train Lasso Regression for feature selection</li>
+                        <li>Train Random Forest Regressor for non-linear relationships</li>
+                        <li>Train Gradient Boosting Regressor (XGBoost) for best performance</li>
+                    </ol>
+
+                    <h3>Phase 4: Model Evaluation</h3>
+                    <ol style="margin-left: 2rem; margin-bottom: 1.5rem;">
+                        <li>Make predictions on test set for each model</li>
+                        <li>Calculate evaluation metrics: R² score, Mean Absolute Error (MAE), Root Mean Squared Error (RMSE)</li>
+                        <li>Compare model performances and select best model</li>
+                        <li>Perform cross-validation to ensure model stability</li>
+                        <li>Analyze prediction errors and residual plots</li>
+                    </ol>
+
+                    <h3>Phase 5: Feature Importance and Visualization</h3>
+                    <ol style="margin-left: 2rem; margin-bottom: 1.5rem;">
+                        <li>Extract feature importance scores from tree-based models</li>
+                        <li>Create visualizations showing top features influencing price</li>
+                        <li>Plot actual vs predicted prices to assess model accuracy</li>
+                        <li>Generate residual plots to check for patterns</li>
+                    </ol>
+
+                    <h2>Results / Expected Output</h2>
+                    <p>The machine learning model successfully predicts house prices with the following outcomes:</p>
+                    <ul style="margin-left: 2rem; margin-bottom: 2rem;">
+                        <li>High model accuracy with R² score typically above 0.85-0.90</li>
+                        <li>Low prediction error: RMSE within 10-15% of average house price</li>
+                        <li>Identification of key features most influencing property values (location, size, age)</li>
+                        <li>Model ready for deployment to predict prices of new properties</li>
+                    </ul>
+                    <p><strong>Performance Metrics:</strong></p>
+                    <ul style="margin-left: 2rem; margin-bottom: 2rem;">
+                        <li>Best model (typically XGBoost or Random Forest) achieves R² > 0.85</li>
+                        <li>Mean Absolute Error: within reasonable range of property prices</li>
+                        <li>Feature importance reveals location and square footage as top predictors</li>
+                    </ul>
+
+                    <h2>Conclusion</h2>
+                    <p>This house price prediction project demonstrates comprehensive application of supervised learning regression techniques. The project successfully builds and evaluates multiple machine learning models to accurately predict property values based on various features.</p>
+                    <p>The implementation showcases skills in data preprocessing, feature engineering, model selection, and evaluation. The solution addresses real-world real estate valuation needs while providing valuable experience in end-to-end machine learning pipeline development. Future enhancements could include time series analysis for price trends, integration with external data sources (schools, amenities), and development of web application for real-time price predictions.</p>
+                    <p>This project provides practical experience in applying machine learning to solve regression problems, demonstrating proficiency in model development, evaluation, and interpretation of results in a business context.</p>
+                    <div style="margin-top: 3rem; padding-top: 2rem; border-top: 2px solid var(--border-color);">
+                        <a href="../project-ideas.html#ml" class="btn btn-primary">← Back to Project Ideas</a>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section"><h3>Quick Links</h3><ul><li><a href="../index.html">Home</a></li><li><a href="../project-ideas.html">Project Ideas</a></li><li><a href="../tools.html">Tools</a></li><li><a href="../learn.html">Learn</a></li><li><a href="../free-pdfs.html">Free PDFs</a></li></ul></div>
+            <div class="footer-section"><h3>Resources</h3><ul><li><a href="../about.html">About Us</a></li><li><a href="../privacy-policy.html">Privacy Policy</a></li></ul></div>
+        </div>
+        <div class="footer-bottom"><p>&copy; 2024 Student Project Helper Hub. All rights reserved.</p></div>
+    </footer>
+    <script src="../js/main.js"></script>
+</body>
+</html>
+

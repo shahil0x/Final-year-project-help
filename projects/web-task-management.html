@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Management Web App - Project Details</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="logo">📚 Student Project Helper Hub</a>
+            <button class="mobile-menu-toggle">☰</button>
+            <ul class="nav-menu">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../project-ideas.html">Project Ideas</a></li>
+                <li><a href="../tools.html">Tools</a></li>
+                <li><a href="../learn.html">Learn</a></li>
+                <li><a href="../free-pdfs.html">Free PDFs</a></li>
+                <li><a href="../about.html">About</a></li>
+            </ul>
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+            <section class="section">
+                <div class="card" style="max-width: 900px; margin: 0 auto;">
+                    <div class="category-badge badge-web">Web Development Project</div>
+                    <h1>Task Management Web App</h1>
+                    <p style="color: var(--text-light); margin-bottom: 2rem;">Build a full-stack task management application with user authentication, task CRUD operations, and real-time updates.</p>
+                    <h2>Problem Statement</h2>
+                    <p>Individuals and teams need efficient tools to organize, track, and manage tasks. This project creates a web-based task management system that allows users to create, update, delete, and organize tasks with user accounts and collaborative features.</p>
+                    <h2>Objectives</h2>
+                    <ul style="margin-left: 2rem; margin-bottom: 2rem;">
+                        <li>Implement user registration and authentication system</li>
+                        <li>Create task CRUD (Create, Read, Update, Delete) operations</li>
+                        <li>Build responsive user interface for task management</li>
+                        <li>Add task categories, priorities, and due dates</li>
+                        <li>Implement real-time updates using WebSockets</li>
+                        <li>Add task filtering and search functionality</li>
+                    </ul>
+                    <h2>Technologies Used</h2>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-bottom: 2rem;">
+                        <div class="card" style="padding: 1rem;"><strong>HTML/CSS</strong></div>
+                        <div class="card" style="padding: 1rem;"><strong>JavaScript</strong></div>
+                        <div class="card" style="padding: 1rem;"><strong>Node.js</strong></div>
+                        <div class="card" style="padding: 1rem;"><strong>MongoDB</strong></div>
+                    </div>
+                    <h2>Dataset / Tools Used</h2>
+                    <ul style="margin-left: 2rem; margin-bottom: 2rem;">
+                        <li><strong>Database:</strong> MongoDB for storing users and tasks</li>
+                        <li><strong>Data Models:</strong> User schema (username, email, password hash), Task schema (title, description, status, priority, dueDate, userId)</li>
+                        <li><strong>Development Tools:</strong> Node.js, Express.js, MongoDB Compass, Postman for API testing</li>
+                        <li><strong>Frontend:</strong> HTML5, CSS3, Vanilla JavaScript (or React for advanced version)</li>
+                    </ul>
+
+                    <h2>Step-by-Step Implementation</h2>
+                    
+                    <h3>Phase 1: Backend Setup</h3>
+                    <ol style="margin-left: 2rem; margin-bottom: 1.5rem;">
+                        <li>Initialize Node.js project with npm and install dependencies (express, mongoose, bcrypt, jsonwebtoken)</li>
+                        <li>Set up Express server with middleware (body-parser, cors, error handling)</li>
+                        <li>Configure MongoDB connection using Mongoose</li>
+                        <li>Create project folder structure (models, routes, controllers, middleware)</li>
+                    </ol>
+
+                    <h3>Phase 2: Database Models</h3>
+                    <ol style="margin-left: 2rem; margin-bottom: 1.5rem;">
+                        <li>Design User model with fields: username, email, password (hashed), createdAt</li>
+                        <li>Create Task model with fields: title, description, status, priority, dueDate, userId, createdAt</li>
+                        <li>Establish relationship between User and Task models</li>
+                        <li>Add validation and constraints to models</li>
+                    </ol>
+
+                    <h3>Phase 3: Authentication System</h3>
+                    <ol style="margin-left: 2rem; margin-bottom: 1.5rem;">
+                        <li>Implement user registration endpoint with password hashing (bcrypt)</li>
+                        <li>Create login endpoint that validates credentials and generates JWT token</li>
+                        <li>Develop authentication middleware to protect routes</li>
+                        <li>Add password validation and error handling</li>
+                    </ol>
+
+                    <h3>Phase 4: Task CRUD API</h3>
+                    <ol style="margin-left: 2rem; margin-bottom: 1.5rem;">
+                        <li>Create POST endpoint for adding new tasks</li>
+                        <li>Implement GET endpoint to retrieve user's tasks with filtering</li>
+                        <li>Build PUT endpoint for updating task details</li>
+                        <li>Develop DELETE endpoint for removing tasks</li>
+                        <li>Add validation and error handling for all endpoints</li>
+                    </ol>
+
+                    <h3>Phase 5: Frontend Development</h3>
+                    <ol style="margin-left: 2rem; margin-bottom: 1.5rem;">
+                        <li>Create HTML structure with forms for registration, login, and task management</li>
+                        <li>Design responsive CSS layout with modern styling</li>
+                        <li>Implement JavaScript for API communication using fetch</li>
+                        <li>Build task list display with dynamic rendering</li>
+                        <li>Add form handling and validation on client side</li>
+                    </ol>
+
+                    <h3>Phase 6: Real-time Features</h3>
+                    <ol style="margin-left: 2rem; margin-bottom: 1.5rem;">
+                        <li>Integrate Socket.io for real-time communication</li>
+                        <li>Emit events when tasks are created, updated, or deleted</li>
+                        <li>Listen for events on client side to update UI instantly</li>
+                        <li>Implement room-based updates for multi-user scenarios</li>
+                    </ol>
+
+                    <h2>Results / Expected Output</h2>
+                    <p>The application provides a complete task management solution with the following capabilities:</p>
+                    <ul style="margin-left: 2rem; margin-bottom: 2rem;">
+                        <li>Users can register and securely log in to their accounts</li>
+                        <li>Full CRUD operations for tasks with intuitive interface</li>
+                        <li>Task organization with categories, priorities, and due dates</li>
+                        <li>Real-time updates when tasks are modified</li>
+                        <li>Responsive design works seamlessly on desktop and mobile devices</li>
+                    </ul>
+                    <p><strong>Performance Metrics:</strong></p>
+                    <ul style="margin-left: 2rem; margin-bottom: 2rem;">
+                        <li>API response time under 200ms for standard operations</li>
+                        <li>Real-time updates delivered within 1 second</li>
+                        <li>Supports hundreds of tasks per user efficiently</li>
+                        <li>Authentication and authorization working correctly</li>
+                    </ul>
+
+                    <h2>Conclusion</h2>
+                    <p>This task management web application demonstrates comprehensive full-stack development skills. The project successfully integrates frontend and backend technologies, implements secure authentication, and provides real-time collaboration features.</p>
+                    <p>The implementation showcases proficiency in RESTful API design, database management, user authentication, and modern web development practices. Future enhancements could include task sharing between users, file attachments, task comments, email notifications, and mobile app versions.</p>
+                    <p>This project provides valuable experience in building production-ready web applications that solve real-world problems while demonstrating understanding of software architecture, security best practices, and user experience design.</p>
+                    <div style="margin-top: 3rem; padding-top: 2rem; border-top: 2px solid var(--border-color);">
+                        <a href="../project-ideas.html#web" class="btn btn-primary">← Back to Project Ideas</a>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section"><h3>Quick Links</h3><ul><li><a href="../index.html">Home</a></li><li><a href="../project-ideas.html">Project Ideas</a></li><li><a href="../tools.html">Tools</a></li><li><a href="../learn.html">Learn</a></li><li><a href="../free-pdfs.html">Free PDFs</a></li></ul></div>
+            <div class="footer-section"><h3>Resources</h3><ul><li><a href="../about.html">About Us</a></li><li><a href="../privacy-policy.html">Privacy Policy</a></li></ul></div>
+        </div>
+        <div class="footer-bottom"><p>&copy; 2024 Student Project Helper Hub. All rights reserved.</p></div>
+    </footer>
+    <script src="../js/main.js"></script>
+</body>
+</html>
+

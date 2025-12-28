@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Expense Tracker Application - Python desktop app with Tkinter GUI, SQLite database, and data visualization. Complete final year project guide.">
+    <title>Expense Tracker Application - Project Details</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="logo">📚 Student Project Helper Hub</a>
+            <button class="mobile-menu-toggle">☰</button>
+            <ul class="nav-menu">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../project-ideas.html">Project Ideas</a></li>
+                <li><a href="../tools.html">Tools</a></li>
+                <li><a href="../learn.html">Learn</a></li>
+                <li><a href="../free-pdfs.html">Free PDFs</a></li>
+                <li><a href="../about.html">About</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <div class="container">
+            <section class="section">
+                <div class="card" style="max-width: 900px; margin: 0 auto;">
+                    <div class="category-badge badge-python">Python Project</div>
+                    <h1>Expense Tracker Application</h1>
+                    <p style="color: var(--text-light); margin-bottom: 2rem;">A desktop application for personal finance management with intuitive GUI, expense categorization, and comprehensive reporting features.</p>
+
+                    <h2>Problem Statement</h2>
+                    <p>Personal financial management remains a challenge for many individuals who struggle to track daily expenses, monitor spending patterns, and maintain budgets. Manual expense tracking using spreadsheets or paper records is time-consuming, error-prone, and lacks visual insights into spending behavior. There is a clear need for an accessible desktop application that enables users to effortlessly record expenses, categorize transactions, visualize spending patterns through charts, and generate monthly reports to support better financial decision-making.</p>
+
+                    <h2>Objectives</h2>
+                    <ul style="margin-left: 2rem; margin-bottom: 2rem;">
+                        <li>Design and implement a user-friendly desktop application with intuitive graphical user interface</li>
+                        <li>Develop expense entry functionality with validation and categorization features</li>
+                        <li>Create a robust database system to store and retrieve expense records efficiently</li>
+                        <li>Implement data visualization capabilities to display spending trends and category distributions</li>
+                        <li>Build reporting features for generating monthly and yearly expense summaries</li>
+                        <li>Include budget setting and monitoring features with alerts for overspending</li>
+                        <li>Enable data export functionality for backup and external analysis</li>
+                    </ul>
+
+                    <h2>Technologies Used</h2>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-bottom: 2rem;">
+                        <div class="card" style="padding: 1rem;">
+                            <strong>Python 3.8+</strong><br>
+                            Core programming language
+                        </div>
+                        <div class="card" style="padding: 1rem;">
+                            <strong>Tkinter</strong><br>
+                            GUI framework for desktop interface
+                        </div>
+                        <div class="card" style="padding: 1rem;">
+                            <strong>SQLite</strong><br>
+                            Lightweight database for local storage
+                        </div>
+                        <div class="card" style="padding: 1rem;">
+                            <strong>Matplotlib</strong><br>
+                            Data visualization and chart generation
+                        </div>
+                        <div class="card" style="padding: 1rem;">
+                            <strong>Pandas</strong><br>
+                            Data manipulation for reports
+                        </div>
+                        <div class="card" style="padding: 1rem;">
+                            <strong>datetime</strong><br>
+                            Date and time handling
+                        </div>
+                    </div>
+
+                    <h2>Dataset / Tools Used</h2>
+                    <ul style="margin-left: 2rem; margin-bottom: 2rem;">
+                        <li><strong>Expense Categories:</strong> Food, Transportation, Entertainment, Shopping, Bills, Healthcare, Education, Miscellaneous</li>
+                        <li><strong>Data Fields:</strong> Date, amount, category, description, payment method (Cash/Card/UPI)</li>
+                        <li><strong>Storage:</strong> SQLite database with tables for expenses, categories, and budgets</li>
+                        <li><strong>Development Tools:</strong> Visual Studio Code, Tkinter Designer (optional), SQLite Browser for database inspection</li>
+                    </ul>
+
+                    <h2>Step-by-Step Implementation</h2>
+                    
+                    <h3>Phase 1: Database Design</h3>
+                    <ol style="margin-left: 2rem; margin-bottom: 1.5rem;">
+                        <li>Create SQLite database schema with expense table (id, date, amount, category, description, payment_method)</li>
+                        <li>Design categories table for managing expense categories</li>
+                        <li>Implement budgets table to store monthly budget limits per category</li>
+                        <li>Add indexes on date and category columns for faster queries</li>
+                    </ol>
+
+                    <h3>Phase 2: GUI Design</h3>
+                    <ol style="margin-left: 2rem; margin-bottom: 1.5rem;">
+                        <li>Create main window with menu bar (File, View, Reports, Help)</li>
+                        <li>Design expense entry form with date picker, amount input, category dropdown, description text field</li>
+                        <li>Build expense list view with sortable columns (date, amount, category)</li>
+                        <li>Implement toolbar with quick action buttons (Add Expense, Delete, Edit, View Reports)</li>
+                        <li>Create dialog windows for editing expenses and setting budgets</li>
+                    </ol>
+
+                    <h3>Phase 3: Core Functionality</h3>
+                    <ol style="margin-left: 2rem; margin-bottom: 1.5rem;">
+                        <li>Develop expense entry function with input validation (amount must be positive, date validation)</li>
+                        <li>Implement expense deletion with confirmation dialog</li>
+                        <li>Create expense editing functionality with pre-filled form</li>
+                        <li>Build expense filtering by date range and category</li>
+                        <li>Add search functionality to find expenses by description keywords</li>
+                    </ol>
+
+                    <h3>Phase 4: Data Visualization</h3>
+                    <ol style="margin-left: 2rem; margin-bottom: 1.5rem;">
+                        <li>Implement pie chart showing expense distribution by category</li>
+                        <li>Create line chart displaying spending trends over time (daily/weekly/monthly)</li>
+                        <li>Develop bar chart comparing expenses across different months</li>
+                        <li>Integrate matplotlib charts into Tkinter interface using FigureCanvasTkAgg</li>
+                        <li>Add chart export functionality (save as PNG/PDF)</li>
+                    </ol>
+
+                    <h3>Phase 5: Reporting Features</h3>
+                    <ol style="margin-left: 2rem; margin-bottom: 1.5rem;">
+                        <li>Generate monthly expense summary report with total spending and category breakdown</li>
+                        <li>Create yearly report showing annual trends and comparisons</li>
+                        <li>Implement budget vs actual spending analysis with visual indicators</li>
+                        <li>Build export functionality to generate reports in PDF or CSV format</li>
+                        <li>Add print functionality for reports</li>
+                    </ol>
+
+                    <h3>Phase 6: Budget Management</h3>
+                    <ol style="margin-left: 2rem; margin-bottom: 1.5rem;">
+                        <li>Create budget setting interface for each category</li>
+                        <li>Implement real-time budget tracking and progress indicators</li>
+                        <li>Add alerts/notifications when spending approaches or exceeds budget limits</li>
+                        <li>Display budget status in dashboard with color-coded indicators (green/yellow/red)</li>
+                    </ol>
+
+                    <h2>Results / Expected Output</h2>
+                    <p>The application provides a complete expense management solution with the following capabilities:</p>
+                    <ul style="margin-left: 2rem; margin-bottom: 2rem;">
+                        <li>Users can add, edit, and delete expenses through an intuitive graphical interface</li>
+                        <li>Expense data is stored securely in SQLite database with proper normalization</li>
+                        <li>Interactive charts provide visual insights into spending patterns and category distributions</li>
+                        <li>Monthly and yearly reports offer comprehensive financial summaries</li>
+                        <li>Budget tracking helps users monitor spending against predefined limits</li>
+                        <li>Data export allows users to backup information and perform external analysis</li>
+                    </ul>
+                    <p><strong>Performance Metrics:</strong></p>
+                    <ul style="margin-left: 2rem; margin-bottom: 2rem;">
+                        <li>Application handles up to 10,000 expense records with smooth performance</li>
+                        <li>Charts render within 2 seconds for datasets up to 1,000 transactions</li>
+                        <li>Search and filter operations complete instantly for standard user datasets</li>
+                        <li>Reports generate in under 3 seconds for monthly summaries</li>
+                    </ul>
+
+                    <h2>Conclusion</h2>
+                    <p>This expense tracker application successfully demonstrates integration of Python GUI development, database management, and data visualization. The project addresses practical personal finance management needs while providing hands-on experience with desktop application development.</p>
+                    <p>The implementation showcases effective use of Tkinter for building user interfaces, SQLite for local data storage, and Matplotlib for creating meaningful visualizations. Future enhancements could include cloud synchronization, mobile app companion, receipt scanning using OCR, and integration with banking APIs for automatic transaction import.</p>
+                    <p>This project offers valuable learning in GUI design principles, database design, and creating user-friendly desktop applications that solve real-world problems.</p>
+
+                    <div style="margin-top: 3rem; padding-top: 2rem; border-top: 2px solid var(--border-color);">
+                        <a href="../project-ideas.html#python" class="btn btn-primary">← Back to Project Ideas</a>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="../project-ideas.html">Project Ideas</a></li>
+                    <li><a href="../tools.html">Tools</a></li>
+                    <li><a href="../learn.html">Learn</a></li>
+                    <li><a href="../free-pdfs.html">Free PDFs</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Resources</h3>
+                <ul>
+                    <li><a href="../about.html">About Us</a></li>
+                    <li><a href="../privacy-policy.html">Privacy Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <p>For educational purposes only.</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Student Project Helper Hub. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>
+

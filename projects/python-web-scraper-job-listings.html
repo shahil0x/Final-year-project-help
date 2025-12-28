@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Web Scraper for Job Listings - Python project with BeautifulSoup, Requests, and Pandas. Complete implementation guide for final year project.">
+    <title>Web Scraper for Job Listings - Project Details</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="logo">📚 Student Project Helper Hub</a>
+            <button class="mobile-menu-toggle">☰</button>
+            <ul class="nav-menu">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../project-ideas.html">Project Ideas</a></li>
+                <li><a href="../tools.html">Tools</a></li>
+                <li><a href="../learn.html">Learn</a></li>
+                <li><a href="../free-pdfs.html">Free PDFs</a></li>
+                <li><a href="../about.html">About</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <div class="container">
+            <section class="section">
+                <div class="card" style="max-width: 900px; margin: 0 auto;">
+                    <div class="category-badge badge-python">Python Project</div>
+                    <h1>Web Scraper for Job Listings</h1>
+                    <p style="color: var(--text-light); margin-bottom: 2rem;">A comprehensive Python application that aggregates job listings from multiple job portals and provides unified search and filtering capabilities.</p>
+
+                    <h2>Problem Statement</h2>
+                    <p>Job seekers often face the challenge of browsing multiple job portals individually to find suitable positions. This time-consuming process requires visiting various websites, entering search criteria repeatedly, and manually comparing opportunities. There is a significant need for an automated solution that consolidates job listings from different sources into a single, searchable interface with advanced filtering options.</p>
+                    <p>The current job search landscape lacks a unified platform that can efficiently extract, normalize, and present job data from diverse sources while maintaining accuracy and currency of information.</p>
+
+                    <h2>Objectives</h2>
+                    <ul style="margin-left: 2rem; margin-bottom: 2rem;">
+                        <li>Develop a web scraping application capable of extracting job listings from multiple popular job portals</li>
+                        <li>Implement data normalization to standardize job information across different sources</li>
+                        <li>Create a user-friendly interface for searching and filtering aggregated job data</li>
+                        <li>Design an export functionality to save job listings in multiple formats (CSV, JSON, Excel)</li>
+                        <li>Ensure ethical scraping practices by implementing rate limiting and respecting robots.txt files</li>
+                        <li>Build a robust error handling mechanism for network issues and website structure changes</li>
+                    </ul>
+
+                    <h2>Technologies Used</h2>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-bottom: 2rem;">
+                        <div class="card" style="padding: 1rem;">
+                            <strong>Python 3.8+</strong><br>
+                            Core programming language
+                        </div>
+                        <div class="card" style="padding: 1rem;">
+                            <strong>BeautifulSoup4</strong><br>
+                            HTML parsing and extraction
+                        </div>
+                        <div class="card" style="padding: 1rem;">
+                            <strong>Requests</strong><br>
+                            HTTP library for web requests
+                        </div>
+                        <div class="card" style="padding: 1rem;">
+                            <strong>Pandas</strong><br>
+                            Data manipulation and analysis
+                        </div>
+                        <div class="card" style="padding: 1rem;">
+                            <strong>Selenium</strong><br>
+                            Dynamic content scraping
+                        </div>
+                        <div class="card" style="padding: 1rem;">
+                            <strong>SQLite</strong><br>
+                            Local database storage
+                        </div>
+                    </div>
+
+                    <h2>Dataset / Tools Used</h2>
+                    <ul style="margin-left: 2rem; margin-bottom: 2rem;">
+                        <li><strong>Target Websites:</strong> Indeed, LinkedIn Jobs, Glassdoor, Naukri.com (or similar platforms)</li>
+                        <li><strong>Data Fields Extracted:</strong> Job title, company name, location, salary range, job description, posting date, application link</li>
+                        <li><strong>Storage:</strong> SQLite database for structured storage, CSV/JSON for export</li>
+                        <li><strong>Development Tools:</strong> Jupyter Notebook for testing, VS Code/PyCharm for development, Git for version control</li>
+                    </ul>
+
+                    <h2>Step-by-Step Implementation</h2>
+                    
+                    <h3>Phase 1: Environment Setup</h3>
+                    <ol style="margin-left: 2rem; margin-bottom: 1.5rem;">
+                        <li>Install Python and required libraries: BeautifulSoup4, requests, pandas, selenium</li>
+                        <li>Set up virtual environment to manage dependencies</li>
+                        <li>Create project directory structure with separate modules for scraping, data processing, and storage</li>
+                        <li>Configure user-agent strings and headers to mimic browser behavior</li>
+                    </ol>
+
+                    <h3>Phase 2: Web Scraping Module</h3>
+                    <ol style="margin-left: 2rem; margin-bottom: 1.5rem;">
+                        <li>Develop individual scraping functions for each target job portal</li>
+                        <li>Implement HTML parsing logic using BeautifulSoup to extract specific job elements</li>
+                        <li>Handle dynamic content using Selenium WebDriver for JavaScript-rendered pages</li>
+                        <li>Add rate limiting mechanisms (delays between requests) to avoid overloading servers</li>
+                        <li>Implement error handling for network timeouts, connection errors, and missing elements</li>
+                        <li>Create functions to check and respect robots.txt files</li>
+                    </ol>
+
+                    <h3>Phase 3: Data Processing</h3>
+                    <ol style="margin-left: 2rem; margin-bottom: 1.5rem;">
+                        <li>Design data normalization functions to standardize job titles, locations, and salary formats</li>
+                        <li>Implement text cleaning to remove HTML tags, special characters, and whitespace</li>
+                        <li>Create validation logic to ensure data quality and completeness</li>
+                        <li>Develop deduplication algorithms to remove duplicate job listings</li>
+                        <li>Add date parsing functionality to standardize posting dates</li>
+                    </ol>
+
+                    <h3>Phase 4: Database Integration</h3>
+                    <ol style="margin-left: 2rem; margin-bottom: 1.5rem;">
+                        <li>Design SQLite database schema with appropriate tables and relationships</li>
+                        <li>Implement database connection and CRUD operations</li>
+                        <li>Create functions to insert, update, and query job listings</li>
+                        <li>Add data integrity constraints and indexing for performance</li>
+                    </ol>
+
+                    <h3>Phase 5: Search and Filter Functionality</h3>
+                    <ol style="margin-left: 2rem; margin-bottom: 1.5rem;">
+                        <li>Develop search algorithms to filter jobs by keywords, location, salary range</li>
+                        <li>Implement sorting options (date, relevance, salary)</li>
+                        <li>Create pagination for large result sets</li>
+                        <li>Build command-line interface or simple GUI using Tkinter for user interaction</li>
+                    </ol>
+
+                    <h3>Phase 6: Export Features</h3>
+                    <ol style="margin-left: 2rem; margin-bottom: 1.5rem;">
+                        <li>Implement CSV export using pandas DataFrame.to_csv()</li>
+                        <li>Add JSON export functionality with proper formatting</li>
+                        <li>Create Excel export with multiple sheets for different job categories</li>
+                        <li>Include metadata (scrape date, source, total listings) in exported files</li>
+                    </ol>
+
+                    <h2>Results / Expected Output</h2>
+                    <p>The application successfully aggregates job listings from multiple sources into a unified database. Users can:</p>
+                    <ul style="margin-left: 2rem; margin-bottom: 2rem;">
+                        <li>Search across thousands of job listings from various portals in a single interface</li>
+                        <li>Filter results by location, salary range, job type, and keywords with response times under 2 seconds</li>
+                        <li>Export filtered results to CSV, JSON, or Excel formats for further analysis</li>
+                        <li>Access up-to-date job information with automated daily scraping schedules</li>
+                    </ul>
+                    <p><strong>Performance Metrics:</strong></p>
+                    <ul style="margin-left: 2rem; margin-bottom: 2rem;">
+                        <li>Successfully scrapes 500-1000 job listings per hour per source</li>
+                        <li>Data accuracy rate of 95%+ in extracting correct job information</li>
+                        <li>Search and filter operations complete within 1-2 seconds for datasets up to 10,000 listings</li>
+                        <li>Export functionality generates files in under 5 seconds for standard result sets</li>
+                    </ul>
+
+                    <h2>Conclusion</h2>
+                    <p>This web scraping project demonstrates practical application of Python libraries for data extraction and processing. The solution addresses a real-world problem faced by job seekers while maintaining ethical web scraping practices.</p>
+                    <p>The project successfully integrates multiple technologies including web scraping, data normalization, database management, and user interface design. Future enhancements could include machine learning-based job recommendation system, email notifications for new matching jobs, and a web-based dashboard for better user experience.</p>
+                    <p>This project provides valuable experience in working with real-world data extraction challenges, handling dynamic web content, and building end-to-end applications that solve practical problems.</p>
+
+                    <div style="margin-top: 3rem; padding-top: 2rem; border-top: 2px solid var(--border-color);">
+                        <a href="../project-ideas.html#python" class="btn btn-primary">← Back to Project Ideas</a>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="../project-ideas.html">Project Ideas</a></li>
+                    <li><a href="../tools.html">Tools</a></li>
+                    <li><a href="../learn.html">Learn</a></li>
+                    <li><a href="../free-pdfs.html">Free PDFs</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Resources</h3>
+                <ul>
+                    <li><a href="../about.html">About Us</a></li>
+                    <li><a href="../privacy-policy.html">Privacy Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <p>For educational purposes only.</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Student Project Helper Hub. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>
+

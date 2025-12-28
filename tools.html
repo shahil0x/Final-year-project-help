@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Free tools for students: CGPA Calculator, Project Title Generator, and Resume Keyword Checker. Make your academic journey easier.">
+    <meta name="keywords" content="CGPA calculator, project title generator, resume checker, student tools, free tools">
+    <title>Free Tools - Student Project Helper Hub</title>
+    <link rel="stylesheet" href="css/styles.css">
+    
+    <!-- Google AdSense Placeholder -->
+    <!-- 
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXX"
+     crossorigin="anonymous"></script>
+    -->
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">📚 Student Project Helper Hub</a>
+            <button class="mobile-menu-toggle">☰</button>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="project-ideas.html">Project Ideas</a></li>
+                <li><a href="tools.html">Tools</a></li>
+                <li><a href="learn.html">Learn</a></li>
+                <li><a href="free-pdfs.html">Free PDFs</a></li>
+                <li><a href="resources.html">Resources</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <div class="container">
+            <section class="section">
+                <h1 class="section-title">Free Tools for Students</h1>
+                <p class="section-description">
+                    Use our free tools to calculate CGPA, generate project titles, and check your resume keywords. All tools are completely free and easy to use.
+                </p>
+
+                <!-- CGPA Calculator -->
+                <div class="tool-card">
+                    <h2 class="tool-title">🎓 CGPA Calculator</h2>
+                    <p>Calculate your Cumulative Grade Point Average (CGPA) by entering your semester credits and SGPA values.</p>
+                    
+                    <div class="tool-form">
+                        <div id="semestersContainer">
+                            <!-- Semester entries will be added here -->
+                        </div>
+                        
+                        <div class="form-group">
+                            <button id="addSemester" class="btn btn-outline">+ Add Semester</button>
+                        </div>
+                        
+                        <div class="form-group">
+                            <button id="calculateCGPA" class="btn btn-primary">Calculate CGPA</button>
+                        </div>
+                        
+                        <div id="cgpaResult"></div>
+                    </div>
+                </div>
+
+                <!-- Project Title Generator -->
+                <div class="tool-card">
+                    <h2 class="tool-title">💡 Project Title Generator</h2>
+                    <p>Generate creative project titles instantly. Perfect for final year projects and mini projects across different domains.</p>
+                    
+                    <div class="tool-form">
+                        <div class="form-group">
+                            <button id="generateTitle" class="btn btn-primary">Generate Project Title</button>
+                        </div>
+                        
+                        <div id="titleResult"></div>
+                    </div>
+                </div>
+
+                <!-- Resume Keyword Checker -->
+                <div class="tool-card">
+                    <h2 class="tool-title">📄 Resume Keyword Checker</h2>
+                    <p>Check how well your resume matches job descriptions. Find missing keywords and improve your resume's ATS compatibility.</p>
+                    
+                    <div class="tool-form">
+                        <div class="form-group">
+                            <label for="resumeText">Paste Your Resume Text:</label>
+                            <textarea id="resumeText" placeholder="Paste your resume content here..."></textarea>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="jobDescription">Paste Job Description (Optional):</label>
+                            <textarea id="jobDescription" placeholder="Paste the job description here for better matching..."></textarea>
+                            <small style="color: var(--text-light);">This will help identify specific keywords from the job posting.</small>
+                        </div>
+                        
+                        <div class="form-group">
+                            <button id="checkKeywords" class="btn btn-primary">Check Keywords</button>
+                        </div>
+                        
+                        <div id="keywordResult"></div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="project-ideas.html">Project Ideas</a></li>
+                    <li><a href="tools.html">Tools</a></li>
+                    <li><a href="learn.html">Learn</a></li>
+                    <li><a href="free-pdfs.html">Free PDFs</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Resources</h3>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <p>For educational purposes only.</p>
+                <p>Help students excel in their projects.</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Student Project Helper Hub. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/tools.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-commerce Customer Analysis - Project Details</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="logo">📚 Student Project Helper Hub</a>
+            <button class="mobile-menu-toggle">☰</button>
+            <ul class="nav-menu">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../project-ideas.html">Project Ideas</a></li>
+                <li><a href="../tools.html">Tools</a></li>
+                <li><a href="../learn.html">Learn</a></li>
+                <li><a href="../free-pdfs.html">Free PDFs</a></li>
+                <li><a href="../about.html">About</a></li>
+            </ul>
+        </div>
+    </nav>
+    <main>
+        <div class="container">
+            <section class="section">
+                <div class="card" style="max-width: 900px; margin: 0 auto;">
+                    <div class="category-badge badge-analytics">Data Analytics Project</div>
+                    <h1>E-commerce Customer Analysis</h1>
+                    <p style="color: var(--text-light); margin-bottom: 2rem;">Perform customer segmentation and analyze purchase patterns to identify high-value customers using clustering algorithms.</p>
+                    <h2>Problem Statement</h2>
+                    <p>E-commerce businesses need to understand customer behavior to improve marketing strategies, personalize experiences, and increase revenue. This project analyzes customer purchase patterns, segments customers into groups, and identifies high-value customers for targeted marketing campaigns.</p>
+                    <h2>Objectives</h2>
+                    <ul style="margin-left: 2rem; margin-bottom: 2rem;">
+                        <li>Perform customer segmentation using clustering algorithms</li>
+                        <li>Analyze purchase patterns and customer lifetime value</li>
+                        <li>Identify high-value, medium-value, and low-value customer segments</li>
+                        <li>Create visualizations showing customer distribution and behavior</li>
+                        <li>Generate insights for marketing strategy and customer retention</li>
+                    </ul>
+                    <h2>Technologies Used</h2>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-bottom: 2rem;">
+                        <div class="card" style="padding: 1rem;"><strong>Python</strong></div>
+                        <div class="card" style="padding: 1rem;"><strong>Scikit-learn</strong></div>
+                        <div class="card" style="padding: 1rem;"><strong>Pandas</strong></div>
+                        <div class="card" style="padding: 1rem;"><strong>Power BI</strong></div>
+                    </div>
+                    <h2>Dataset / Tools Used</h2>
+                    <ul style="margin-left: 2rem; margin-bottom: 2rem;">
+                        <li><strong>Sample Datasets:</strong> E-commerce transaction data, retail customer purchase history, online store datasets</li>
+                        <li><strong>Data Fields:</strong> Customer ID, transaction date, product purchased, quantity, price, category, customer demographics</li>
+                        <li><strong>RFM Metrics:</strong> Recency (last purchase date), Frequency (number of purchases), Monetary (total spending)</li>
+                        <li><strong>Development Tools:</strong> Jupyter Notebook, scikit-learn, pandas for data manipulation</li>
+                    </ul>
+
+                    <h2>Step-by-Step Implementation</h2>
+                    
+                    <h3>Phase 1: Data Collection and Preprocessing</h3>
+                    <ol style="margin-left: 2rem; margin-bottom: 1.5rem;">
+                        <li>Load customer transaction data from CSV or database</li>
+                        <li>Clean data: remove duplicates, handle missing values, standardize formats</li>
+                        <li>Aggregate transactions by customer to create customer-level metrics</li>
+                        <li>Validate data quality and check for outliers</li>
+                    </ol>
+
+                    <h3>Phase 2: RFM Analysis</h3>
+                    <ol style="margin-left: 2rem; margin-bottom: 1.5rem;">
+                        <li>Calculate Recency: days since last purchase for each customer</li>
+                        <li>Calculate Frequency: total number of purchases per customer</li>
+                        <li>Calculate Monetary: total amount spent by each customer</li>
+                        <li>Normalize RFM scores using quantile-based binning (1-5 scale)</li>
+                        <li>Create RFM segment codes by combining scores</li>
+                    </ol>
+
+                    <h3>Phase 3: Customer Segmentation</h3>
+                    <ol style="margin-left: 2rem; margin-bottom: 1.5rem;">
+                        <li>Prepare features for clustering (RFM scores, additional features like average order value)</li>
+                        <li>Standardize features using StandardScaler</li>
+                        <li>Apply K-means clustering algorithm with optimal number of clusters (elbow method)</li>
+                        <li>Analyze cluster characteristics and assign meaningful labels</li>
+                        <li>Validate cluster quality using silhouette score</li>
+                    </ol>
+
+                    <h3>Phase 4: Segment Analysis</h3>
+                    <ol style="margin-left: 2rem; margin-bottom: 1.5rem;">
+                        <li>Identify high-value customers (champions, loyal customers)</li>
+                        <li>Analyze at-risk customers requiring retention strategies</li>
+                        <li>Examine customer lifetime value (CLV) for each segment</li>
+                        <li>Study purchase patterns and product preferences by segment</li>
+                    </ol>
+
+                    <h3>Phase 5: Visualization and Reporting</h3>
+                    <ol style="margin-left: 2rem; margin-bottom: 1.5rem;">
+                        <li>Create visualizations showing segment distribution</li>
+                        <li>Build RFM heatmaps displaying segment characteristics</li>
+                        <li>Design scatter plots showing customer relationships</li>
+                        <li>Generate segment profile reports with actionable insights</li>
+                    </ol>
+
+                    <h2>Results / Expected Output</h2>
+                    <p>The analysis successfully segments customers into distinct groups with clear behavioral patterns:</p>
+                    <ul style="margin-left: 2rem; margin-bottom: 2rem;">
+                        <li>Identification of 4-6 distinct customer segments (Champions, Loyal Customers, At-Risk, Lost Customers, etc.)</li>
+                        <li>Clear understanding of segment characteristics and value to business</li>
+                        <li>Actionable recommendations for targeted marketing campaigns</li>
+                        <li>Customer retention strategies tailored to each segment</li>
+                    </ul>
+                    <p><strong>Performance Metrics:</strong></p>
+                    <ul style="margin-left: 2rem; margin-bottom: 2rem;">
+                        <li>Clustering algorithm achieves silhouette score above 0.5 indicating good separation</li>
+                        <li>High-value segments identified with 20-30% of customers generating 70-80% of revenue</li>
+                        <li>Clear segment characteristics enabling targeted marketing strategies</li>
+                    </ul>
+
+                    <h2>Conclusion</h2>
+                    <p>This project demonstrates practical application of unsupervised learning and customer analytics in e-commerce. The RFM analysis and clustering approach provides actionable insights that help businesses understand customer behavior, identify high-value segments, and develop targeted marketing strategies.</p>
+                    <p>The implementation showcases proficiency in data preprocessing, feature engineering, machine learning algorithms, and business analytics. Future enhancements could include predictive modeling for customer churn, recommendation systems based on segment preferences, and automated segment-based campaign management.</p>
+                    <p>This project provides valuable experience in applying data science techniques to solve real-world business problems while creating meaningful insights that drive strategic decision-making.</p>
+                    <div style="margin-top: 3rem; padding-top: 2rem; border-top: 2px solid var(--border-color);">
+                        <a href="../project-ideas.html#analytics" class="btn btn-primary">← Back to Project Ideas</a>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section"><h3>Quick Links</h3><ul><li><a href="../index.html">Home</a></li><li><a href="../project-ideas.html">Project Ideas</a></li><li><a href="../tools.html">Tools</a></li><li><a href="../learn.html">Learn</a></li><li><a href="../free-pdfs.html">Free PDFs</a></li></ul></div>
+            <div class="footer-section"><h3>Resources</h3><ul><li><a href="../about.html">About Us</a></li><li><a href="../privacy-policy.html">Privacy Policy</a></li></ul></div>
+        </div>
+        <div class="footer-bottom"><p>&copy; 2024 Student Project Helper Hub. All rights reserved.</p></div>
+    </footer>
+    <script src="../js/main.js"></script>
+</body>
+</html>
